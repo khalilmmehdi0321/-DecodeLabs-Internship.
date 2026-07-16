@@ -1,0 +1,73 @@
+/* Base Resets */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+/* Header Section styling */
+header {
+    height: 80px; /* Blueprint ke mutabik height */
+    width: 100vw;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 50px;
+    background-color: #ffffff;
+    border-bottom: 1px solid #ccc;
+}
+
+nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #333;
+}
+
+/* Hero Section styling */
+.hero-container {
+    min-height: 60vh; /* Minimum height adjustable */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #e2e8f0;
+    padding: 120px 0; /* Padding as per layout */
+}
+
+.hero-container h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.cta-btn {
+    padding: 10px 20px;
+    background-color: #0070f3;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* Content Grid Layout (12 Columns Grid Concept) */
+.hont-cooles {
+    max-width: 1200px; /* Content width as per blueprint */
+    margin: 60px auto; /* Row margin as per blueprint */
+    display: grid;
+    grid-template-columns: 8fr 4fr; /* Main article aur Sidebar display */
+    gap: 24px; /* Gutter size as per blueprint */
+    padding: 0 20px;
+}
+
+/* Footer Section styling */
+footer {
+    height: 400px; /* Height as per blueprint */
+    background-color: #1e293b; /* Drafting Blue theme color */
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
